@@ -6,12 +6,18 @@ AnyKernel3 - Flashable Zip Template for Kernel Releases with Ramdisk Modificatio
 This fork is only made for MT6785 devices
 
 > [!NOTE]
-> This AnyKernel setup made for
-> only Android 17 
+> **This AnyKernel setup made for:**
+> 
+> only Android 17
+> 
 > No Ramdisk modifications
-> No modules 
+> 
+> No modules
+> 
 > No patch
-> No VB Meta patch 
+> 
+> No VB Meta patch
+> 
 > Only kernel replacement
 
 If you wanna use with your device which does not meet every criteria here, fork the upstream and do modifications.
